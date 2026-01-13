@@ -14,6 +14,7 @@ set(SOURCES
     CastToString.cpp
     Common.h
     Conditional.cpp
+    DisableFunctionName.cpp
     TestAppender.h
     Main.cpp
     MessagePrefix.cpp

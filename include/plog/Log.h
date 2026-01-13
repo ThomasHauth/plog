@@ -15,9 +15,9 @@
 #   define PLOG_GET_THIS()      reinterpret_cast<void*>(0)
 #endif
 
-#if PLOG_DISABLE_FUNCTION_NAME
+#ifdef PLOG_DISABLE_FUNCTION_NAME
 #   define PLOG_GET_FUNC()      ""
-#elif _MSC_VER
+#elif defined(_MSC_VER)
 #   define PLOG_GET_FUNC()      __FUNCTION__
 #elif defined(__BORLANDC__)
 #   define PLOG_GET_FUNC()      __FUNC__
